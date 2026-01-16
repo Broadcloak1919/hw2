@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в аккаунт</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <main class="page">
+        <div class="login">
+            <header class="login__header">
+                <h1 class="login__title">Login to your account</h1>
+                <a href="#" class="login__link">Sign Up</a>
+            </header>
+            
+            <p class="login__text">Enter your email below to login to your account</p>
+
+            <form class="form">
+                <div class="form__field">
+                    <label class="form__label" for="email">Email</label>
+                    <input 
+                        class="form__input" 
+                        type="email" 
+                        id="email" 
+                        placeholder="m@example.com"
+                    >
+                </div>
+
+                <div class="form__field">
+                    <div class="form__row">
+                        <label class="form__label" for="password">Password</label>
+                        <a href="#" class="form__link">Forgot your password?</a>
+                    </div>
+                    <input 
+                        class="form__input" 
+                        type="password" 
+                        id="password"
+                    >
+                </div>
+
+                <button class="btn btn--primary">Login</button>
+                <button class="btn btn--secondary" type="button">Login with Google</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
